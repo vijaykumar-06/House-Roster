@@ -1,0 +1,121 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-primary: #f4f5f7;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #ebecf0;
+  --bg-hover: #e2e4e9;
+  --bg-selected: #e9f2ff;
+  --bg-overlay: rgba(0, 0, 0, 0.5);
+
+  --text-primary: #172b4d;
+  --text-secondary: #5e6c84;
+  --text-tertiary: #97a0af;
+  --text-inverse: #ffffff;
+
+  --border-color: #dfe1e6;
+  --border-focus: #4c9aff;
+
+  --brand-primary: #0052cc;
+  --brand-hover: #0065ff;
+  --brand-light: #deebff;
+
+  --status-todo: #dfe1e6;
+  --status-progress: #0052cc;
+  --status-review: #ff991f;
+  --status-done: #36b37e;
+
+  --priority-highest: #cd1316;
+  --priority-high: #e97f33;
+  --priority-medium: #ffab00;
+  --priority-low: #2684ff;
+  --priority-lowest: #57d9a3;
+
+  --label-blue: #deebff;
+  --label-blue-text: #0747a6;
+  --label-green: #e3fcef;
+  --label-green-text: #006644;
+  --label-yellow: #fffae6;
+  --label-yellow-text: #ff8b00;
+  --label-red: #ffebe6;
+  --label-red-text: #bf2600;
+  --label-purple: #eae6ff;
+  --label-purple-text: #403294;
+  --label-teal: #e6fcff;
+  --label-teal-text: #008da6;
+
+  --shadow-sm: 0 1px 2px rgba(9, 30, 66, 0.08);
+  --shadow-md: 0 4px 8px -2px rgba(9, 30, 66, 0.12), 0 0 1px rgba(9, 30, 66, 0.2);
+  --shadow-lg: 0 8px 16px -4px rgba(9, 30, 66, 0.12), 0 0 1px rgba(9, 30, 66, 0.2);
+  --shadow-xl: 0 20px 32px -8px rgba(9, 30, 66, 0.2), 0 0 1px rgba(9, 30, 66, 0.2);
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-primary: #1a1a2e;
+    --bg-secondary: #16213e;
+    --bg-tertiary: #0f3460;
+    --bg-hover: #1a3a6a;
+    --bg-selected: #1a3a6a;
+    --bg-overlay: rgba(0, 0, 0, 0.7);
+
+    --text-primary: #e0e0e0;
+    --text-secondary: #a0a0b0;
+    --text-tertiary: #707080;
+
+    --border-color: #2a2a4a;
+    --border-focus: #4c9aff;
+
+    --brand-primary: #4c9aff;
+    --brand-hover: #6eb5ff;
+    --brand-light: #1a3a6a;
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 8px -2px rgba(0, 0, 0, 0.4), 0 0 1px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 8px 16px -4px rgba(0, 0, 0, 0.4), 0 0 1px rgba(0, 0, 0, 0.5);
+    --shadow-xl: 0 20px 32px -8px rgba(0, 0, 0, 0.5), 0 0 1px rgba(0, 0, 0, 0.5);
+  }
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
